@@ -1,0 +1,14 @@
+/* Page-specific styles */
+.app-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 1rem;
+}
+
+.placeholder-text {
+  color: var(--color-text-secondary);
+  font-size: 1.1rem;
+}
